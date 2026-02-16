@@ -1,0 +1,10 @@
+{
+  "name": "shadow-vouch-bot",
+  "version": "1.0.0",
+  "description": "Shadow Vouch Bot",
+  "main": "vouch.js",
+  "type": "commonjs",
+  "dependencies": {
+    "discord.js": "^14.21.0"
+  }
+}
